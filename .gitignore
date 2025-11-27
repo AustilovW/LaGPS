@@ -1,0 +1,44 @@
+
+# Ignorar carpetas y archivos fuera del proyecto
+../*
+!/LaGPS/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Ignorar archivos y carpetas típicos de usuario
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de sistema
+*.swp
+*.swo
+
+# Ignorar archivos de bases de datos temporales
+*.db
+*.sqlite
+
+# Ignorar archivos de salida
+*.pyo
+
+# Ignorar archivos de pruebas
+*.test
+*.spec
+
+# Project specific
+gastos.csv
+uv.lock
